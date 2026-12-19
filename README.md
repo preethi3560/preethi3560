@@ -1,16 +1,35 @@
-## Hi there 👋
 
-<!--
-**preethi3560/preethi3560** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Preethi! 👋
 
-Here are some ideas to get you started:
+### Aspiring Data Analyst | Data Science & AI Graduate
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub Portfolio!
+
+I am a B.Com CA graduate and a Data Science & AI course graduate from FITA Academy. I am passionate about data analysis, problem-solving, and learning new technologies.
+
+## 🎓 Education
+- B.Com CA
+- Data Science & AI – FITA Academy
+
+## 💻 Technical Skills
+- Python – Basic
+- Data Analysis
+- Data Visualization
+- Power BI – Learning
+
+## 📊 Projects
+### 1. Sales Data Analysis Dashboard
+Power BI project focused on analysing sales data and visualizing business performance.
+
+### 2. Customer Data Analysis
+Python-based project focused on exploring customer data and identifying useful insights.
+
+## 🎯 Career Goal
+Seeking an opportunity as a Data Analyst or Data Science Fresher to apply my knowledge and grow professionally.
+
+## 📍 Location
+Chennai, Tamil Nadu, India
+
+## 📧 Contact
+Email: Your Professional Email ID
+
