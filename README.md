@@ -31,5 +31,5 @@ Seeking an opportunity as a Data Analyst or Data Science Fresher to apply my kno
 Chennai, Tamil Nadu, India
 
 ## 📧 Contact
-Email: Your Professional Email ID
+Email: preethi352006@gmail.com
 
